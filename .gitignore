@@ -1,0 +1,12 @@
+.gemini
+node_modules
+dist
+.env
+*.log
+.DS_Store
+.vscode
+register.js
+scratch/
+test_auth*.js
+test_fetch*.js
+test_notif.js

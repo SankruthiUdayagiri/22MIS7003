@@ -1,0 +1,24 @@
+:root {
+  --bg-gradient: linear-gradient(135deg, #09090b 0%, #18181b 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  font-family: "Inter", "Roboto", "Helvetica", "Arial", sans-serif;
+  color: #fff;
+  text-align: left !important;
+  min-height: 100vh;
+}
+
+/* Explicitly override any residual Vite centered text */
+#root {
+  text-align: left !important;
+  width: 100%;
+}
